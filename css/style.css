@@ -15,6 +15,30 @@ body{
     animation: moveH1 6.0s ease-in-out infinite;
 }
 
+.cloud-1{
+    animation: moveCloud1 30s linear infinite;
+}
+
+.cloud-2{
+    animation: moveCloud2 27s linear infinite;
+}
+
+.ball-rotate1{
+    animation: moveBall1 10s linear infinite;
+}
+
+.ball-rotate2{
+    animation: moveBall2 14s linear infinite;
+}
+
+.ball-rotate3{
+    animation: moveBall3 12s linear infinite;
+}
+
+.aboutPics{
+    margin-left: -12px;
+}
+
 @keyframes moveH1 {
     0% , 100%{
         transform: translateX(0px);
@@ -23,4 +47,49 @@ body{
         transform: translateX(30px);
     }
 }
+
+@keyframes moveCloud1 {
+    0%{
+        transform: translateX(-240px);
+    }
+    100%{
+        transform: translateX(100vw);
+    }
+}
+
+@keyframes moveCloud2 {
+    0%{
+        transform: translateX(-200px);
+    }
+    100%{
+        transform: translateX(100vw);
+    }
+}
+
+@keyframes moveBall1 {
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(-360deg);
+    }
+}
+@keyframes moveBall2 {
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(-360deg);
+    }
+}
+
+@keyframes moveBall3 {
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(-360deg);
+    }
+}
+
 
