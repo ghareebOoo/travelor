@@ -437,6 +437,9 @@
   .flex {
     display: flex;
   }
+  .grid {
+    display: grid;
+  }
   .hidden {
     display: none;
   }
@@ -554,6 +557,22 @@
     --tw-translate-y: calc(calc(1 / 2 * 100%) * -1);
     translate: var(--tw-translate-x) var(--tw-translate-y);
   }
+  .translate-y-20 {
+    --tw-translate-y: calc(var(--spacing) * 20);
+    translate: var(--tw-translate-x) var(--tw-translate-y);
+  }
+  .translate-y-24 {
+    --tw-translate-y: calc(var(--spacing) * 24);
+    translate: var(--tw-translate-x) var(--tw-translate-y);
+  }
+  .translate-y-28 {
+    --tw-translate-y: calc(var(--spacing) * 28);
+    translate: var(--tw-translate-x) var(--tw-translate-y);
+  }
+  .translate-y-30 {
+    --tw-translate-y: calc(var(--spacing) * 30);
+    translate: var(--tw-translate-x) var(--tw-translate-y);
+  }
   .translate-y-32 {
     --tw-translate-y: calc(var(--spacing) * 32);
     translate: var(--tw-translate-x) var(--tw-translate-y);
@@ -578,6 +597,9 @@
   }
   .resize {
     resize: both;
+  }
+  .grid-cols-1 {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
   }
   .flex-col {
     flex-direction: column;
@@ -980,6 +1002,9 @@
     .md\:block {
       display: block;
     }
+    .md\:flex {
+      display: flex;
+    }
     .md\:h-0 {
       height: 0px;
     }
@@ -1092,6 +1117,12 @@
     .xl\:top-70 {
       top: calc(var(--spacing) * 70);
     }
+    .xl\:top-\[26\%\] {
+      top: 26%;
+    }
+    .xl\:top-\[28\%\] {
+      top: 28%;
+    }
     .xl\:top-\[30\%\] {
       top: 30%;
     }
@@ -1182,6 +1213,25 @@
     .xl\:translate-y-20 {
       --tw-translate-y: calc(var(--spacing) * 20);
       translate: var(--tw-translate-x) var(--tw-translate-y);
+    }
+    .xl\:translate-y-30 {
+      --tw-translate-y: calc(var(--spacing) * 30);
+      translate: var(--tw-translate-x) var(--tw-translate-y);
+    }
+    .xl\:translate-y-32 {
+      --tw-translate-y: calc(var(--spacing) * 32);
+      translate: var(--tw-translate-x) var(--tw-translate-y);
+    }
+    .xl\:translate-y-34 {
+      --tw-translate-y: calc(var(--spacing) * 34);
+      translate: var(--tw-translate-x) var(--tw-translate-y);
+    }
+    .xl\:translate-y-40 {
+      --tw-translate-y: calc(var(--spacing) * 40);
+      translate: var(--tw-translate-x) var(--tw-translate-y);
+    }
+    .xl\:grid-cols-\[2fr_3fr\] {
+      grid-template-columns: 2fr 3fr;
     }
     .xl\:flex-row {
       flex-direction: row;
